@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="800" height="1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b6fd6"/>
+      <stop offset="0.5" stop-color="#0b2f7a"/>
+      <stop offset="1" stop-color="#050f2e"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7fe7ff"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#bff3ff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#bff3ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="facets" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 20 L20 0 L40 20 L20 40Z" fill="none" stroke="#7fe7ff" stroke-width="1" opacity="0.14"/>
+    </pattern>
+    <g id="gem">
+      <polygon points="-50,-16 -28,-44 28,-44 50,-16 0,50" fill="#39c6f0" stroke="#052a5c" stroke-width="3" stroke-linejoin="round"/>
+      <polygon points="-50,-16 -28,-44 -14,-16" fill="#bff3ff"/>
+      <polygon points="-28,-44 28,-44 14,-16 -14,-16" fill="#e9fbff"/>
+      <polygon points="28,-44 50,-16 14,-16" fill="#8fe4fb"/>
+      <polygon points="-50,-16 -14,-16 0,50" fill="#56d1f5"/>
+      <polygon points="-14,-16 14,-16 0,50" fill="#9be9ff"/>
+      <polygon points="14,-16 50,-16 0,50" fill="#1e9fd0"/>
+      <polygon points="-50,-16 -28,-44 28,-44 50,-16 0,50" fill="none" stroke="#052a5c" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+    <path id="spark" d="M0 -14 L3 -3 L14 0 L3 3 L0 14 L-3 3 L-14 0 L-3 -3Z" fill="#ffffff"/>
+  </defs>
+
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect width="400" height="600" fill="url(#facets)"/>
+
+  <circle cx="200" cy="84" r="120" fill="url(#halo)"/>
+
+  <use href="#gem" transform="translate(200 82) scale(1.25)"/>
+  <use href="#gem" transform="translate(74 96) scale(0.5) rotate(-14)"/>
+  <use href="#gem" transform="translate(326 96) scale(0.5) rotate(14)"/>
+
+  <use href="#spark" transform="translate(142 34) scale(1.3)"/>
+  <use href="#spark" transform="translate(270 44)"/>
+  <use href="#spark" transform="translate(40 40) scale(0.8)"/>
+  <use href="#spark" transform="translate(362 36) scale(0.9)"/>
+  <use href="#spark" transform="translate(240 128) scale(0.7)"/>
+  <g opacity="0.4">
+    <use href="#spark" transform="translate(24 300)"/>
+    <use href="#spark" transform="translate(378 460) scale(0.8)"/>
+    <use href="#spark" transform="translate(20 560) scale(0.7)"/>
+  </g>
+
+  <!-- title -->
+  <g font-family="Impact, Arial Black, sans-serif" text-anchor="middle">
+    <text x="200" y="182" font-size="50" fill="#050f2e" stroke="#050f2e" stroke-width="10" stroke-linejoin="round" letter-spacing="3">DIAMOND</text>
+    <text x="200" y="182" font-size="50" fill="url(#ice)" letter-spacing="3">DIAMOND</text>
+  </g>
+  <line x1="46" y1="202" x2="118" y2="202" stroke="#7fe7ff" stroke-width="2"/>
+  <line x1="282" y1="202" x2="354" y2="202" stroke="#7fe7ff" stroke-width="2"/>
+  <text x="200" y="212" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="26" letter-spacing="4" fill="#ffffff" text-anchor="middle">DYNASTY</text>
+
+  <rect x="6" y="6" width="388" height="588" rx="12" fill="none" stroke="#7fe7ff" stroke-width="4"/>
+  <rect x="12" y="12" width="376" height="576" rx="8" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.4"/>
+</svg>

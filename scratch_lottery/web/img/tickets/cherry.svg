@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="800" height="1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a7a"/>
+      <stop offset="0.5" stop-color="#d4123c"/>
+      <stop offset="1" stop-color="#5c0619"/>
+    </linearGradient>
+    <radialGradient id="cherry" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ff8fa3"/>
+      <stop offset="0.45" stop-color="#e3123f"/>
+      <stop offset="1" stop-color="#7a0420"/>
+    </radialGradient>
+    <linearGradient id="yellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffbd0"/>
+      <stop offset="1" stop-color="#ffc21a"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="3" fill="#ffffff" opacity="0.10"/>
+    </pattern>
+    <g id="pair">
+      <path d="M-22 10 Q-6 -52 26 -62" stroke="#3d7a1c" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M24 14 Q22 -36 26 -62" stroke="#3d7a1c" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M26 -62 C46 -82 74 -74 82 -58 C60 -48 40 -50 26 -62Z" fill="#5fc22e" stroke="#2f6a12" stroke-width="2"/>
+      <circle cx="-24" cy="30" r="28" fill="url(#cherry)" stroke="#5c0619" stroke-width="2.5"/>
+      <circle cx="26" cy="36" r="28" fill="url(#cherry)" stroke="#5c0619" stroke-width="2.5"/>
+      <ellipse cx="-34" cy="20" rx="8" ry="5" fill="#fff" opacity="0.7" transform="rotate(-30 -34 20)"/>
+      <ellipse cx="16" cy="26" rx="8" ry="5" fill="#fff" opacity="0.7" transform="rotate(-30 16 26)"/>
+    </g>
+  </defs>
+
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect width="400" height="600" fill="url(#dots)"/>
+
+  <!-- explosion burst -->
+  <polygon fill="url(#yellow)" stroke="#b34700" stroke-width="3" stroke-linejoin="round"
+    points="200,6 222,48 262,18 266,62 316,46 300,90 352,96 312,124 350,160 296,158 300,204 258,174 232,214 208,172 168,214 150,172 104,200 112,154 56,160 92,122 46,94 100,88 84,42 136,60 142,16 180,48"/>
+
+  <use href="#pair" transform="translate(196 92) scale(0.95)"/>
+
+  <!-- background cherries -->
+  <g opacity="0.18">
+    <use href="#pair" transform="translate(44 330) scale(0.45) rotate(-12)"/>
+    <use href="#pair" transform="translate(352 400) scale(0.5) rotate(14)"/>
+    <use href="#pair" transform="translate(40 520) scale(0.5) rotate(10)"/>
+    <use href="#pair" transform="translate(356 566) scale(0.4) rotate(-10)"/>
+  </g>
+
+  <!-- title -->
+  <g font-family="Impact, Arial Black, sans-serif" text-anchor="middle" transform="rotate(-3 200 190)">
+    <text x="200" y="204" font-size="56" fill="#3d0714" stroke="#3d0714" stroke-width="12" stroke-linejoin="round">CHERRY BOMB</text>
+    <text x="200" y="204" font-size="56" fill="#ffffff">CHERRY BOMB</text>
+  </g>
+
+  <rect x="6" y="6" width="388" height="588" rx="12" fill="none" stroke="#ffd9e0" stroke-width="4"/>
+</svg>

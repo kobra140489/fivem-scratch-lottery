@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 96" width="1040" height="96">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c81e3a"/>
+      <stop offset="1" stop-color="#6d0b1c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8cf"/>
+      <stop offset="0.5" stop-color="#ffd447"/>
+      <stop offset="1" stop-color="#c98a00"/>
+    </linearGradient>
+    <radialGradient id="bulb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.4" stop-color="#ffe98a"/>
+      <stop offset="1" stop-color="#ffb300" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bulbs" width="40" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="7" r="7" fill="url(#bulb)"/>
+      <circle cx="20" cy="7" r="2.6" fill="#fffbe0"/>
+    </pattern>
+    <g id="ticket">
+      <rect x="-22" y="-30" width="44" height="60" rx="5" fill="url(#gold)" stroke="#5a3d00" stroke-width="2.5"/>
+      <rect x="-15" y="-8" width="30" height="30" rx="3" fill="#b9b9b9" stroke="#5a3d00" stroke-width="1.5"/>
+      <text x="0" y="-13" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="13" fill="#5a3d00" text-anchor="middle">$$$</text>
+    </g>
+  </defs>
+
+  <rect width="1040" height="96" fill="url(#bar)"/>
+  <rect y="2" width="1040" height="14" fill="url(#bulbs)"/>
+  <rect y="80" width="1040" height="14" fill="url(#bulbs)"/>
+
+  <use href="#ticket" transform="translate(250 48) rotate(-14) scale(0.8)"/>
+  <use href="#ticket" transform="translate(790 48) rotate(14) scale(0.8)"/>
+
+  <g font-family="Impact, Arial Black, sans-serif" text-anchor="middle">
+    <text x="520" y="66" font-size="52" letter-spacing="6" fill="#3d0510" stroke="#3d0510" stroke-width="8" stroke-linejoin="round">SCRATCH &amp; WIN</text>
+    <text x="520" y="66" font-size="52" letter-spacing="6" fill="url(#gold)">SCRATCH &amp; WIN</text>
+  </g>
+  <g font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="13" letter-spacing="3" fill="#ffd9de">
+    <text x="60" y="53">INSTANT PRIZES</text>
+    <text x="842" y="53">PLAY RESPONSIBLY</text>
+  </g>
+</svg>

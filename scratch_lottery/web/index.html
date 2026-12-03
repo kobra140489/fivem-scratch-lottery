@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scratch Lottery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SCRATCH TICKET -->
+    <section id="scratch" class="view" hidden>
+        <div class="ticket-wrap">
+            <div class="ticket" id="ticket">
+                <img class="ticket-art" id="ticket-art" alt="">
+                <div class="play" id="play">
+                    <div class="play-inner" id="play-inner"></div>
+                    <canvas id="coat"></canvas>
+                </div>
+                <div class="serial" id="serial"></div>
+            </div>
+            <div class="side">
+                <div class="result" id="result" hidden>
+                    <div class="result-title" id="result-title"></div>
+                    <div class="result-amount" id="result-amount"></div>
+                </div>
+                <p class="hint" id="scratch-hint">Hold the mouse button and rub the panel to scratch.</p>
+                <button class="btn ghost" id="reveal-all">Reveal all</button>
+                <button class="btn" id="scratch-close">Close</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISPENSER -->
+    <section id="shop" class="view" hidden>
+        <div class="machine">
+            <img class="marquee" src="img/dispenser.svg" alt="">
+            <header class="machine-head">
+                <h1 id="shop-label"></h1>
+                <nav class="tabs" id="shop-tabs" hidden>
+                    <button class="tab active" data-tab="buy">Buy tickets</button>
+                    <button class="tab" data-tab="manage">Manage</button>
+                </nav>
+                <button class="x" data-close>&times;</button>
+            </header>
+            <div class="notice" id="shop-notice" hidden>The lottery is temporarily closed.</div>
+            <div class="machine-body" id="shop-buy"></div>
+            <div class="machine-body" id="shop-manage" hidden></div>
+        </div>
+    </section>
+
+    <!-- ADMIN -->
+    <section id="admin" class="view" hidden>
+        <div class="machine admin">
+            <header class="machine-head">
+                <h1>Lottery admin</h1>
+                <button class="x" data-close>&times;</button>
+            </header>
+            <div class="machine-body" id="admin-body"></div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="800" height="1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7b733"/>
+      <stop offset="0.4" stop-color="#b8740f"/>
+      <stop offset="1" stop-color="#3a2204"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffbd6"/>
+      <stop offset="0.45" stop-color="#ffd447"/>
+      <stop offset="1" stop-color="#b87400"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3a8"/>
+      <stop offset="1" stop-color="#d99a0b"/>
+    </linearGradient>
+    <pattern id="lines" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="14" fill="#000" opacity="0.06"/>
+    </pattern>
+    <g id="coin">
+      <ellipse cx="0" cy="0" rx="26" ry="9" fill="#b87400"/>
+      <ellipse cx="0" cy="-5" rx="26" ry="9" fill="url(#gold)" stroke="#8a5600" stroke-width="1.5"/>
+    </g>
+    <g id="ingot">
+      <polygon points="-34,10 34,10 26,-10 -26,-10" fill="url(#bar)" stroke="#8a5600" stroke-width="2"/>
+      <polygon points="-26,-10 26,-10 20,-18 -20,-18" fill="#fff6c0" stroke="#8a5600" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect width="400" height="600" fill="url(#lines)"/>
+
+  <!-- mountain ridge + sun -->
+  <circle cx="200" cy="70" r="58" fill="#fff3a8" opacity="0.55"/>
+  <polygon points="0,150 60,74 110,118 170,44 240,112 290,66 350,120 400,84 400,222 0,222" fill="#5a3606" opacity="0.55"/>
+
+  <!-- crossed pickaxes -->
+  <g transform="translate(200 78)" stroke-linecap="round">
+    <g transform="rotate(38)">
+      <rect x="-4" y="-56" width="8" height="112" rx="3" fill="#7a4a12" stroke="#3a2204" stroke-width="2"/>
+      <path d="M-44 -40 Q0 -70 44 -40 Q0 -54 -44 -40Z" fill="#d9dde3" stroke="#3a2204" stroke-width="2"/>
+    </g>
+    <g transform="rotate(-38)">
+      <rect x="-4" y="-56" width="8" height="112" rx="3" fill="#7a4a12" stroke="#3a2204" stroke-width="2"/>
+      <path d="M-44 -40 Q0 -70 44 -40 Q0 -54 -44 -40Z" fill="#d9dde3" stroke="#3a2204" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- treasure pile -->
+  <use href="#ingot" transform="translate(78 132)"/>
+  <use href="#ingot" transform="translate(322 132)"/>
+  <use href="#coin" transform="translate(132 142)"/>
+  <use href="#coin" transform="translate(132 134)"/>
+  <use href="#coin" transform="translate(132 126)"/>
+  <use href="#coin" transform="translate(268 142)"/>
+  <use href="#coin" transform="translate(268 134)"/>
+  <use href="#coin" transform="translate(268 126)"/>
+  <use href="#coin" transform="translate(268 118)"/>
+
+  <!-- title -->
+  <g font-family="Impact, Arial Black, sans-serif" text-anchor="middle">
+    <text x="200" y="198" font-size="66" fill="#2b1802" stroke="#2b1802" stroke-width="12" stroke-linejoin="round" letter-spacing="2">GOLD RUSH</text>
+    <text x="200" y="198" font-size="66" fill="url(#gold)" letter-spacing="2">GOLD RUSH</text>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#fffbe0">
+    <path d="M40 40 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+    <path d="M356 34 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+    <path d="M368 250 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z" opacity="0.5"/>
+    <path d="M26 420 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z" opacity="0.5"/>
+  </g>
+
+  <rect x="6" y="6" width="388" height="588" rx="12" fill="none" stroke="url(#gold)" stroke-width="4"/>
+  <rect x="12" y="12" width="376" height="576" rx="8" fill="none" stroke="#2b1802" stroke-width="1.5" opacity="0.5"/>
+</svg>

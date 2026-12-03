@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!--
+  Texture sheet for the dispenser models (1024 x 1024).
+  build.ps1 screenshots this page and turns it into the model texture.
+  Regions (pixels) must match gen.js:
+    A  stand front      0,0     400x1000
+    B  counter panel    416,0   600x546
+    C1 counter header   416,560 600x150
+    C2 stand header     416,720 600x220
+    swatches            y 952..1016 : body 416, red 496, metal 576, black 656 (64px each)
+-->
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1024px;height:1024px;background:#1d1f24;overflow:hidden;font-family:"Arial Black",Arial,sans-serif}
+.r{position:absolute;overflow:hidden;box-sizing:border-box}
+img{display:block}
+
+/* ---------- A: floor machine front ---------- */
+#A{left:0;top:0;width:400px;height:1000px;background:linear-gradient(180deg,#2a2d34,#17181c)}
+#A .frame{position:absolute;left:14px;right:14px;top:14px;height:590px;border-radius:10px;background:#0b0c0f;box-shadow:inset 0 0 0 3px #a3162e, inset 0 0 0 6px #45090f}
+#A .grid{position:absolute;left:30px;top:30px;width:340px;display:grid;grid-template-columns:repeat(3,100px);gap:14px 20px}
+.slot{position:relative;width:100px;height:270px}
+.slot img{width:100px;height:150px;border-radius:5px;box-shadow:0 0 0 2px #000,0 4px 8px rgba(0,0,0,.8)}
+.slot .glass{position:absolute;left:0;top:0;width:100px;height:150px;border-radius:5px;background:linear-gradient(115deg,rgba(255,255,255,.28) 0,rgba(255,255,255,0) 32%,rgba(255,255,255,0) 70%,rgba(255,255,255,.10) 100%)}
+.slot .feed{position:absolute;left:8px;top:158px;width:84px;height:10px;border-radius:3px;background:#000;box-shadow:inset 0 2px 3px #000,0 1px 0 #555}
+.slot .btn{position:absolute;left:22px;top:182px;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 38% 30%,#ffe9a6,#f0b81f 55%,#8a5b00);box-shadow:0 0 0 4px #2b2b2b,0 0 0 6px #777,0 5px 8px rgba(0,0,0,.8);color:#3d2600;font-size:30px;line-height:56px;text-align:center}
+.slot .lbl{position:absolute;left:0;top:246px;width:100px;text-align:center;font-size:9px;letter-spacing:1px;color:#b9bcc4}
+
+#A .screen{position:absolute;left:30px;top:626px;width:200px;height:110px;border-radius:8px;background:linear-gradient(180deg,#07301a,#03170c);box-shadow:inset 0 0 0 3px #000,0 0 0 3px #555;color:#6dff9a;text-align:center}
+#A .screen b{display:block;margin-top:22px;font-size:17px;letter-spacing:1px;white-space:nowrap}
+#A .screen i{display:block;margin-top:8px;font-style:normal;font-size:11px;letter-spacing:2px;color:#3ccf6e}
+#A .cash{position:absolute;left:254px;top:626px;width:116px;height:50px;border-radius:6px;background:#0c0c0e;box-shadow:0 0 0 3px #666}
+#A .cash:before{content:"";position:absolute;left:14px;right:14px;top:21px;height:8px;border-radius:3px;background:#000;box-shadow:0 0 0 2px #39d267}
+#A .card{position:absolute;left:254px;top:690px;width:116px;height:46px;border-radius:6px;background:#0c0c0e;box-shadow:0 0 0 3px #666}
+#A .card:before{content:"";position:absolute;left:14px;right:14px;top:20px;height:6px;border-radius:3px;background:#2a2a2a;box-shadow:0 0 0 1px #888}
+#A .tiny{position:absolute;font-size:9px;letter-spacing:2px;color:#b9bcc4}
+#A .tray{position:absolute;left:60px;top:800px;width:280px;height:74px;border-radius:8px;background:linear-gradient(180deg,#000,#101114);box-shadow:inset 0 10px 16px #000,0 0 0 3px #666,0 0 0 6px #2b2b2b}
+#A .take{position:absolute;left:0;width:400px;top:770px;text-align:center;font-size:15px;letter-spacing:5px;color:#ffd447}
+#A .legal{position:absolute;left:0;width:400px;top:912px;text-align:center;font-size:10px;letter-spacing:3px;color:#8d919b}
+#A .stripe{position:absolute;left:0;width:400px;top:948px;height:52px;background:repeating-linear-gradient(135deg,#a3162e 0 22px,#6d0b1c 22px 44px)}
+
+/* ---------- B: counter display panel ---------- */
+#B{left:416px;top:0;width:600px;height:546px;background:linear-gradient(180deg,#e9edf2,#b9c0c9)}
+#B .in{position:absolute;left:10px;top:10px;right:10px;bottom:10px;border-radius:8px;background:#101216;box-shadow:inset 0 0 0 3px #a3162e}
+#B .grid{position:absolute;left:36px;top:24px;display:grid;grid-template-columns:repeat(3,150px);gap:14px 39px}
+.cs{position:relative;width:150px;height:242px}
+.cs img{width:150px;height:225px;border-radius:6px;box-shadow:0 0 0 2px #000,0 5px 10px rgba(0,0,0,.8)}
+.cs .glass{position:absolute;left:0;top:0;width:150px;height:225px;border-radius:6px;background:linear-gradient(115deg,rgba(255,255,255,.30) 0,rgba(255,255,255,0) 30%,rgba(255,255,255,0) 72%,rgba(255,255,255,.12) 100%)}
+.cs .tab{position:absolute;left:55px;top:205px;width:40px;height:34px;border-radius:6px;background:linear-gradient(180deg,#ffe489,#e0a510);box-shadow:0 0 0 2px #3d2600,0 3px 5px rgba(0,0,0,.7);color:#3d2600;font-size:22px;line-height:34px;text-align:center}
+
+/* ---------- C: header signs ---------- */
+.sign{background:linear-gradient(180deg,#c81e3a,#6d0b1c)}
+.bulbs{position:absolute;left:0;right:0;height:16px;background:radial-gradient(circle,#fffbe0 0 3px,#ffd24a 4px,rgba(255,179,0,0) 8px) 0 0/30px 16px}
+.gold{background:linear-gradient(180deg,#fff8cf,#ffd447 50%,#c98a00);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:Impact,"Arial Black",sans-serif;-webkit-text-stroke:0}
+.sh{position:absolute;left:0;right:0;text-align:center;font-family:Impact,"Arial Black",sans-serif;color:#3d0510;-webkit-text-stroke:9px #3d0510}
+.tx{position:absolute;left:0;right:0;text-align:center}
+#C1{left:416px;top:560px;width:600px;height:150px}
+#C1 .sh,#C1 .tx{top:32px;font-size:72px;letter-spacing:5px;line-height:86px}
+#C2{left:416px;top:720px;width:600px;height:220px}
+#C2 .sh.a,#C2 .tx.a{top:22px;font-size:104px;letter-spacing:14px;line-height:108px}
+#C2 .sub{position:absolute;left:0;right:0;top:136px;text-align:center;font-size:36px;letter-spacing:8px;color:#fff3c2;font-family:Impact,"Arial Black",sans-serif;text-shadow:0 3px 0 #3d0510}
+
+.sw{position:absolute;top:952px;width:64px;height:64px}
+</style></head><body>
+
+<div class="r" id="A">
+  <div class="frame"></div>
+  <div class="grid" id="gridA"></div>
+  <div class="screen"><b>SELECT TICKET</b><i>INSTANT PRIZES</i><i>GOOD LUCK!</i></div>
+  <div class="cash"></div><div class="tiny" style="left:254px;top:608px;width:116px;text-align:center">CASH</div>
+  <div class="card"></div><div class="tiny" style="left:254px;top:742px;width:116px;text-align:center">CARD</div>
+  <div class="take">TAKE YOUR TICKET</div>
+  <div class="tray"></div>
+  <div class="legal">PLAY RESPONSIBLY &nbsp;•&nbsp; 18+</div>
+  <div class="stripe"></div>
+</div>
+
+<div class="r" id="B"><div class="in"></div><div class="grid" id="gridB"></div></div>
+
+<div class="r sign" id="C1">
+  <div class="bulbs" style="top:4px"></div><div class="bulbs" style="bottom:4px"></div>
+  <div class="sh">SCRATCH &amp; WIN</div><div class="tx"><span class="gold" style="font-size:72px;letter-spacing:5px;line-height:86px">SCRATCH &amp; WIN</span></div>
+</div>
+
+<div class="r sign" id="C2">
+  <div class="bulbs" style="top:4px"></div><div class="bulbs" style="bottom:4px"></div>
+  <div class="sh a">LOTTERY</div><div class="tx a"><span class="gold" style="font-size:104px;letter-spacing:14px;line-height:108px">LOTTERY</span></div>
+  <div class="sub">SCRATCH &amp; WIN</div>
+</div>
+
+<div class="sw" style="left:416px;background:#1d1f24"></div>
+<div class="sw" style="left:496px;background:#a3162e"></div>
+<div class="sw" style="left:576px;background:#8c9096"></div>
+<div class="sw" style="left:656px;background:#08090a"></div>
+
+<script>
+// Ticket art shown in the windows, in order. Swap these for your own ticket images.
+var TICKETS = ['clover','cherry','gold','diamond','nights','millionaire'];
+var base = '../../scratch_lottery/web/img/tickets/';
+var a = '', b = '';
+TICKETS.forEach(function (t, i) {
+  a += '<div class="slot"><img src="' + base + t + '.svg"><div class="glass"></div><div class="feed"></div><div class="btn">' + (i + 1) + '</div><div class="lbl">PRESS TO BUY</div></div>';
+  b += '<div class="cs"><img src="' + base + t + '.svg"><div class="glass"></div><div class="tab">' + (i + 1) + '</div></div>';
+});
+document.getElementById('gridA').innerHTML = a;
+document.getElementById('gridB').innerHTML = b;
+</script>
+</body></html>

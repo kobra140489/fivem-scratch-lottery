@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="800" height="1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2a2e"/>
+      <stop offset="0.5" stop-color="#101012"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8cf"/>
+      <stop offset="0.4" stop-color="#f3cf63"/>
+      <stop offset="0.6" stop-color="#b8892a"/>
+      <stop offset="1" stop-color="#f6dc8c"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f3cf63" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f3cf63" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="deco" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 48 A24 24 0 0 1 48 48 M8 48 A16 16 0 0 1 40 48 M16 48 A8 8 0 0 1 32 48" fill="none" stroke="#f3cf63" stroke-width="1" opacity="0.13"/>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect width="400" height="600" fill="url(#deco)"/>
+  <circle cx="200" cy="80" r="150" fill="url(#spot)"/>
+
+  <!-- art deco fan -->
+  <g transform="translate(200 132)" stroke="url(#gold)" stroke-width="2.5" fill="none" opacity="0.85">
+    <path d="M0 0 L-170 -60"/><path d="M0 0 L-140 -100"/><path d="M0 0 L-96 -128"/><path d="M0 0 L-48 -140"/>
+    <path d="M0 0 L0 -144"/>
+    <path d="M0 0 L48 -140"/><path d="M0 0 L96 -128"/><path d="M0 0 L140 -100"/><path d="M0 0 L170 -60"/>
+  </g>
+
+  <!-- crown -->
+  <g transform="translate(200 74)">
+    <path d="M-54 30 L-66 -26 L-32 4 L0 -44 L32 4 L66 -26 L54 30Z" fill="url(#gold)" stroke="#5a3d00" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="-56" y="30" width="112" height="14" rx="3" fill="url(#gold)" stroke="#5a3d00" stroke-width="3"/>
+    <circle cx="-66" cy="-28" r="7" fill="#fff8cf" stroke="#5a3d00" stroke-width="2"/>
+    <circle cx="0" cy="-46" r="8" fill="#fff8cf" stroke="#5a3d00" stroke-width="2"/>
+    <circle cx="66" cy="-28" r="7" fill="#fff8cf" stroke="#5a3d00" stroke-width="2"/>
+    <polygon points="0,6 9,18 0,30 -9,18" fill="#e2203f" stroke="#5a3d00" stroke-width="1.5"/>
+    <circle cx="-30" cy="20" r="5" fill="#39c6f0" stroke="#5a3d00" stroke-width="1.5"/>
+    <circle cx="30" cy="20" r="5" fill="#39c6f0" stroke="#5a3d00" stroke-width="1.5"/>
+  </g>
+
+  <!-- title -->
+  <text x="200" y="152" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="30" letter-spacing="6" fill="#ffffff" text-anchor="middle">VINEWOOD</text>
+  <g font-family="Impact, Arial Black, sans-serif" text-anchor="middle">
+    <text x="200" y="204" font-size="54" fill="#000" stroke="#000" stroke-width="10" stroke-linejoin="round" letter-spacing="2">MILLIONAIRE</text>
+    <text x="200" y="204" font-size="54" fill="url(#gold)" letter-spacing="2">MILLIONAIRE</text>
+  </g>
+  <g fill="url(#gold)">
+    <polygon points="34,146 40,140 46,146 40,152"/>
+    <polygon points="354,146 360,140 366,146 360,152"/>
+  </g>
+
+  <rect x="6" y="6" width="388" height="588" rx="12" fill="none" stroke="url(#gold)" stroke-width="4"/>
+  <rect x="13" y="13" width="374" height="574" rx="7" fill="none" stroke="url(#gold)" stroke-width="1.2"/>
+</svg>
